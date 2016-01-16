@@ -1,5 +1,15 @@
 Welcome to the swatantra.github.io wiki!
 
+[[images/715_001.jpg]]
+> GANDHI SPINNING WHEEL-INDIAN NATIONAL CONGRESS FLAG-SELF ADHESIVE-SCARCE- MNH (G-01)  
+> Item number: 281403715  
+> Current price:	2.99 € ± 221.22 INR  
+> Bid increment:	2.00 € ± 147.97 INR  
+> Starting date:	Fri, 17 Oct 2014 18:46:10 (UTC+1.0)  
+> Ending date:	Fri, 3 Apr 2015 16:05:05 (UTC+1.0)  
+>
+> &mdash; GANDHI SPINNING WHEEL-INDIAN NATIONAL CONGRESS FLAG-SELF ADHESIVE-SCARCE- MNH (G-01) - Delcampe.net http://www.delcampe.net/page/item/id,281403715,var,GANDHI-SPINNING-WHEEL-INDIAN-NATIONAL-CONGRESS-FLAG-SELF-ADHESIVE-SCARCE-MNH-G-01,language,E.html
+
 [[images/image_thumb[1].png]]
 [[images/2.jpg]]
 > On 15th October 2015, India Post released two postage stamps in denomination of Rs. 5 each&nbsp; and a miniature sheet featuring Gandhi Ji and Charkha.The stamps shows two popular types of Charkha, Peti charkha and Bardoli charkha whereas&nbsp; the miniature sheet depicts Gandhi ji with Charkha.
