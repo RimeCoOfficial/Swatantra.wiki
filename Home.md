@@ -1,5 +1,10 @@
 Welcome to the swatantra.github.io wiki!
 
+[[images/tumblr_ly0yhlvbK71qbyamm.jpg]]
+> Gandhi’s spinning wheel with Satyagraha (Gandhi’s policy of passive political resistance)
+>
+> &mdash; Icons of hope - teeks(http://tkillustration.tumblr.com/iconsofhope)
+
 [[images/India 1930s patriotic Flag label 4.5 inch x 7inch.JPG]]
 > Purna Swaraj Flag (1931-1947) was formulated by the members of the Congress Working Committee chaired by Sardar Ballavbhai Patel in accordance with the inputs from Jawaharlal Nehru in Bombay in August 1931. Earlier, the ‘Flag Committee – 1931’ headed by Dr Pattabhi Sitaramiyyaa failed miserably to recommend/find a suitable flag design. 
 Note: Pingali Venkayyaa was not even invited / included in the ‘Flag Committee-1931’ for deliberation, nor he was a member of the Congress Working Committee, (probably by then; Pingali Venkayyaa had withdrawn himself from the mainstream politics). The design of the Purna Swaraj Flag was transferred to Khadi bunting by another Congress volunteer Dr. N. S. Hardikar.
